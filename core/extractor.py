@@ -1,16 +1,13 @@
-from langchain_mistralai import ChatMistralAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough,RunnableLambda
-
-
 
 from langchain_openai import ChatOpenAI
 import os
 
 def get_llm():
     return ChatOpenAI(
-        model="openai/gpt-oss-20b",  # <-- THIS IS THE ONLY MODEL NAME YOU SHOULD USE NOW
+        model="openai/gpt-oss-20b",  
         api_key=os.getenv("GROQ_API_KEY"),
         base_url="https://api.groq.com/openai/v1", 
         temperature=0.3
