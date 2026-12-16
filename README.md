@@ -21,6 +21,8 @@ Answers in the chat are grounded in the video's own transcript, so you can skip 
 The screenshots below show the app processing a video about common myths (breakfast, carrots, camel humps, and more).
 
 
+### YT Video
+
 [![YouTube Video](https://img.youtube.com/vi/_oBS3lpvCFg/0.jpg)](https://youtu.be/_oBS3lpvCFg?si=gpg-RzBBlkXInhO9)
 
 
